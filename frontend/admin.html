@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin | Resume &amp; Bio-data Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/profile-placeholder.svg" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">AD</span>
+        <span>Resume Admin</span>
+      </a>
+      <div class="admin-header-actions">
+        <a href="index.html" class="btn btn-outline admin-header-btn">View Website</a>
+        <button type="button" id="admin-logout-btn" class="btn btn-outline admin-header-btn" hidden>Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="login-view">
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">Administration</span>
+          <h1>Admin Login</h1>
+          <p>Sign in to add, edit, and delete portfolio records through the existing REST APIs.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container admin-login-wrap">
+          <section class="card admin-login-card">
+            <div id="login-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+            <form id="admin-login-form" novalidate>
+              <div class="form-group">
+                <label for="admin-username">Username</label>
+                <input type="text" id="admin-username" name="username" class="form-control" autocomplete="username" placeholder="Enter admin username" required />
+                <span id="admin-username-error" class="field-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="admin-password">Password</label>
+                <input type="password" id="admin-password" name="password" class="form-control" autocomplete="current-password" placeholder="Enter admin password" required />
+                <span id="admin-password-error" class="field-error"></span>
+              </div>
+              <button type="submit" id="admin-login-btn" class="btn btn-primary">Sign In</button>
+            </form>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <div id="dashboard-view" hidden>
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">Content Management</span>
+          <h1>Admin Dashboard</h1>
+          <p>Manage the personal profile, education, skills, certifications, experience, projects, and social links.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+          <div id="admin-status" class="form-feedback" role="status" aria-live="polite"></div>
+
+          <div id="admin-loading" class="admin-loading">Loading dashboard data...</div>
+
+          <div id="dashboard-content" hidden>
+            <section class="card admin-overview">
+              <div>
+                <p class="admin-overview-label">Primary Profile</p>
+                <h2 id="admin-profile-name">No personal profile yet</h2>
+                <p id="admin-profile-meta">Create the personal information record first. All other records are linked to its real person_id.</p>
+              </div>
+              <button type="button" id="admin-refresh-btn" class="btn btn-outline">Refresh Data</button>
+            </section>
+
+            <div id="admin-stats" class="admin-stats" aria-label="Record counts"></div>
+            <div id="admin-tabs" class="admin-tabs" role="tablist" aria-label="Record types"></div>
+
+            <div class="admin-workspace">
+              <section class="card admin-list-panel">
+                <div class="admin-panel-heading">
+                  <div>
+                    <h2 id="resource-title">Personal Info</h2>
+                    <p id="resource-description"></p>
+                  </div>
+                  <div class="admin-panel-actions">
+                    <button type="button" id="add-record-btn" class="btn btn-primary admin-btn-sm">Add Record</button>
+                    <button type="button" id="refresh-resource-btn" class="btn btn-outline admin-btn-sm">Refresh</button>
+                  </div>
+                </div>
+                <div id="profile-required-notice" class="admin-empty" hidden>
+                  Create a personal information record before adding records to this section.
+                </div>
+                <div id="records-list" class="admin-records"></div>
+              </section>
+
+              <section class="card admin-form-panel" id="record-form-panel" hidden>
+                <div class="admin-panel-heading">
+                  <div>
+                    <h2 id="record-form-title">Add Record</h2>
+                    <p id="record-form-subtitle"></p>
+                  </div>
+                </div>
+                <div id="record-form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+                <form id="record-form" novalidate>
+                  <div id="record-form-fields" class="admin-form-grid"></div>
+                  <div class="admin-form-actions">
+                    <button type="submit" id="record-save-btn" class="btn btn-primary">Save Record</button>
+                    <button type="button" id="record-cancel-btn" class="btn btn-outline">Cancel</button>
+                  </div>
+                </form>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> <span id="footer-owner-name">Resume &amp; Bio-data Website.</span></p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="experience.html">Experience</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

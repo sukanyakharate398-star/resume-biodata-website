@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Resume &amp; Bio-data Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/profile-placeholder.svg" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" id="brand-mark">RB</span>
+        <span id="brand-name">Resume &amp; Bio-data</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="education.html" class="nav-link">Education</a></li>
+          <li><a href="skills.html" class="nav-link">Skills &amp; Projects</a></li>
+          <li><a href="experience.html" class="nav-link">Experience</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Resume &amp; Bio-data Portfolio</span>
+          <div id="hero-status" class="form-feedback" role="status" aria-live="polite"></div>
+          <h1 id="hero-name">Loading profile...</h1>
+          <p id="hero-headline" class="hero-role">Connecting to backend API...</p>
+          <p id="hero-summary" class="hero-text">
+            Fetching personal profile details from the server.
+          </p>
+          <div class="objective-box">
+            <strong>Career Objective</strong>
+            <p id="hero-objective">Loading career objective...</p>
+          </div>
+          <div class="hero-actions">
+            <a href="#explore-sections" class="btn btn-primary smooth-scroll">
+              <span>Explore More</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <polyline points="19 12 12 19 5 12" />
+              </svg>
+            </a>
+            <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+            <a href="#" id="hero-resume-link" class="btn btn-outline" target="_blank" rel="noopener noreferrer" style="display: none;">View Resume</a>
+          </div>
+        </div>
+
+        <aside class="hero-photo-card">
+          <img
+            id="hero-profile-img"
+            src="assets/images/profile-placeholder.svg"
+            alt="Profile photograph placeholder"
+            class="profile-photo"
+          />
+          <p id="hero-photo-caption" class="photo-caption">Profile Photograph</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="explore-sections" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Explore Portfolio Sections</h2>
+          <p>Navigate across all six sections of this resume and bio-data website.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+            </div>
+            <h3>About &amp; Bio-data</h3>
+            <p>Personal bio-data details, professional summary, career objective, and key strengths.</p>
+            <a href="about.html" class="card-link">View About &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <h3>Education</h3>
+            <p>Academic qualifications, institutions, completion years, and placeholder academic notes.</p>
+            <a href="education.html" class="card-link">View Education &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <h3>Skills &amp; Projects</h3>
+            <p>Programming languages, tools, and featured projects with interactive category filters.</p>
+            <a href="skills.html" class="card-link">View Skills &amp; Projects &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+              </svg>
+            </div>
+            <h3>Experience &amp; Certifications</h3>
+            <p>Internships, work experience placeholders, completed courses, and certifications.</p>
+            <a href="experience.html" class="card-link">View Experience &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <h3>Contact</h3>
+            <p>Email, phone, location, social links, and a validated frontend inquiry form.</p>
+            <a href="contact.html" class="card-link">Open Contact Page &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> <span id="footer-owner-name">Resume &amp; Bio-data Website.</span></p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="experience.html">Experience</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

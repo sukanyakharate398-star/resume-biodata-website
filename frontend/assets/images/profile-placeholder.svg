@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Profile photograph placeholder">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="24" fill="url(#bgGrad)" />
+  <circle cx="265" cy="55" r="42" fill="#ffffff" fill-opacity="0.08" />
+  <circle cx="50" cy="260" r="55" fill="#ffffff" fill-opacity="0.06" />
+  <!-- Shoulders / Jacket -->
+  <path d="M52 320 C52 248, 102 218, 160 218 C218 218, 268 248, 268 320 Z" fill="#0f172a" />
+  <!-- Shirt Collar -->
+  <path d="M126 222 L160 264 L194 222 C183 219, 171 218, 160 218 C149 218, 137 219, 126 222 Z" fill="url(#shirtGrad)" />
+  <!-- Neck -->
+  <rect x="138" y="176" width="44" height="48" rx="18" fill="#f1c29b" />
+  <!-- Head -->
+  <circle cx="160" cy="134" r="54" fill="#f8d2b0" />
+  <!-- Hair -->
+  <path d="M106 126 C106 84, 132 68, 160 68 C192 68, 214 88, 214 126 C206 108, 190 98, 162 98 C134 98, 114 108, 106 126 Z" fill="#1e293b" />
+  <!-- Subtle Facial Features -->
+  <circle cx="141" cy="134" r="4" fill="#1e293b" />
+  <circle cx="179" cy="134" r="4" fill="#1e293b" />
+  <path d="M145 156 Q160 168 175 156" fill="none" stroke="#9a5b3c" stroke-width="3.5" stroke-linecap="round" />
+</svg>

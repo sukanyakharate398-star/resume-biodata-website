@@ -1,0 +1,369 @@
+[hidden] {
+  display: none !important;
+}
+
+.admin-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.admin-header-btn {
+  padding: 0.55rem 1rem;
+  font-size: 0.88rem;
+}
+
+.admin-login-wrap {
+  max-width: 480px;
+}
+
+.admin-login-card {
+  padding: 2rem;
+}
+
+.admin-login-card h1 {
+  font-size: 1.7rem;
+  color: var(--color-navy);
+  margin-bottom: 0.4rem;
+}
+
+.admin-login-card > p {
+  margin-bottom: 1.25rem;
+}
+
+.admin-login-card .btn {
+  width: 100%;
+}
+
+.admin-loading {
+  padding: 2rem;
+  text-align: center;
+  color: var(--color-muted);
+  background: var(--color-surface);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.admin-overview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.admin-overview h2 {
+  font-size: 1.35rem;
+  color: var(--color-navy);
+  margin-bottom: 0.25rem;
+}
+
+.admin-overview p {
+  font-size: 0.93rem;
+  color: var(--color-muted);
+}
+
+.admin-overview-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-primary) !important;
+  margin-bottom: 0.2rem;
+}
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.admin-stat-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.admin-stat-card strong {
+  display: block;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  color: var(--color-navy);
+}
+
+.admin-stat-card span {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.admin-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.admin-tab {
+  padding: 0.55rem 0.95rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-muted);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.admin-tab:hover {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+  background: var(--color-primary-soft);
+}
+
+.admin-tab.active {
+  color: #ffffff;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.admin-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.admin-list-panel,
+.admin-form-panel {
+  padding: 1.5rem;
+}
+
+.admin-panel-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.85rem;
+  margin-bottom: 1.1rem;
+}
+
+.admin-panel-heading h2 {
+  font-size: 1.3rem;
+  color: var(--color-navy);
+  margin-bottom: 0.25rem;
+}
+
+.admin-panel-heading p {
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.admin-panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.admin-btn-sm {
+  padding: 0.52rem 0.9rem;
+  font-size: 0.86rem;
+}
+
+.admin-btn-danger {
+  background: var(--color-error);
+  color: #ffffff;
+  border-color: var(--color-error);
+}
+
+.admin-btn-danger:hover {
+  background: #991b1b;
+  color: #ffffff;
+  border-color: #991b1b;
+}
+
+.admin-records {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.admin-record-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  padding: 1rem 1.1rem;
+  transition: var(--transition);
+}
+
+.admin-record-card:hover {
+  border-color: #cbd5e1;
+  box-shadow: var(--shadow-sm);
+}
+
+.admin-record-card h3 {
+  font-size: 1.03rem;
+  color: var(--color-navy);
+  margin-bottom: 0.2rem;
+  line-height: 1.35;
+}
+
+.admin-record-card p {
+  font-size: 0.88rem;
+  color: var(--color-muted);
+  overflow-wrap: anywhere;
+}
+
+.admin-record-card .admin-record-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-top: 0.45rem;
+}
+
+.admin-record-meta {
+  font-weight: 600;
+  color: var(--color-primary-dark);
+}
+
+.admin-record-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+.admin-chip {
+  display: inline-block;
+  margin: 0.45rem 0.35rem 0 0;
+  padding: 0.14rem 0.55rem;
+  border-radius: 999px;
+  background: var(--color-primary-soft);
+  color: var(--color-primary-dark);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.admin-empty {
+  padding: 1.25rem;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-alt);
+  color: var(--color-muted);
+  font-size: 0.92rem;
+  text-align: center;
+}
+
+.admin-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.95rem;
+}
+
+.admin-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.admin-form-field.full {
+  grid-column: 1 / -1;
+}
+
+.admin-form-field label {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+.admin-form-field .required-mark {
+  color: var(--color-error);
+}
+
+.admin-form-field .field-hint {
+  font-size: 0.78rem;
+  color: var(--color-muted);
+}
+
+.admin-form-field .field-error {
+  margin-top: 0;
+}
+
+.admin-form-field textarea.form-control {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.admin-form-field .admin-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.62rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-alt);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.admin-form-field .admin-checkbox-label input {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--color-primary);
+}
+
+.admin-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.25rem;
+}
+
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (max-width: 992px) {
+  .admin-workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .admin-overview {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .admin-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-form-field.full {
+    grid-column: auto;
+  }
+
+  .admin-login-card {
+    padding: 1.4rem;
+  }
+
+  .admin-list-panel,
+  .admin-form-panel {
+    padding: 1.2rem;
+  }
+
+  .admin-header-btn {
+    padding: 0.45rem 0.7rem;
+    font-size: 0.8rem;
+  }
+}
