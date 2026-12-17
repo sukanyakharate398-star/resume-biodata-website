@@ -34,7 +34,14 @@ const configuredOrigins = (
   .map((origin) => origin.trim())
   .filter(Boolean);
 const sameServerOrigins = [`http://localhost:${PORT}`, `http://127.0.0.1:${PORT}`];
-const allowedOrigins = Array.from(new Set([...sameServerOrigins, ...configuredOrigins]));
+// Render exposes the public service URL via RENDER_EXTERNAL_URL; include it so
+// same-origin POST requests (which send an Origin header) are accepted in production.
+const deploymentOrigins = [process.env.RENDER_EXTERNAL_URL]
+  .filter(Boolean)
+  .map((origin) => origin.trim().replace(/\/+$/, ''));
+const allowedOrigins = Array.from(
+  new Set([...sameServerOrigins, ...configuredOrigins, ...deploymentOrigins])
+);
 
 app.use(
   cors({

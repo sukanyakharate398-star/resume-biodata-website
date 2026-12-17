@@ -2,7 +2,7 @@
   'use strict';
 
   const API_BASE =
-    (typeof window !== 'undefined' && window.RESUME_API_BASE_URL) || 'http://localhost:5000';
+    (typeof window !== 'undefined' && window.RESUME_API_BASE_URL) || '';
   const TOKEN_KEY = 'resume_admin_token';
   const USERNAME_KEY = 'resume_admin_username';
   const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -394,7 +394,7 @@
         body: opts.body !== undefined ? JSON.stringify(opts.body) : undefined
       });
     } catch (error) {
-      throw new Error(`Cannot reach backend server at ${API_BASE}. Please ensure the Express server is running.`);
+      throw new Error(`Cannot reach backend server at ${API_BASE || window.location.origin}. Please ensure the Express server is running.`);
     }
 
     let payload = null;

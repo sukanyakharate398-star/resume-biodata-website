@@ -1,12 +1,13 @@
 /**
  * Frontend-Backend API Integration Module
- * Connects all six HTML pages to the Express REST API on http://localhost:5000
+ * Connects all six HTML pages to the Express REST API via same-origin relative URLs
+ * (with an optional window.RESUME_API_BASE_URL override).
  * using safe DOM construction (no innerHTML with untrusted/DB values).
  */
 
 (function () {
   const API_BASE_URL =
-    (typeof window !== 'undefined' && window.RESUME_API_BASE_URL) || 'http://localhost:5000';
+    (typeof window !== 'undefined' && window.RESUME_API_BASE_URL) || '';
   const FALLBACK_PROFILE_IMG = 'assets/images/profile-placeholder.svg';
 
   // Per-page in-memory cache to avoid duplicate GET requests on the same page load
@@ -45,7 +46,7 @@
       })
       .catch((error) => {
         if (error instanceof TypeError) {
-          throw new Error(`Cannot reach backend server at ${API_BASE_URL}. Please ensure the Express server is running.`);
+          throw new Error(`Cannot reach backend server at ${API_BASE_URL || window.location.origin}. Please ensure the Express server is running.`);
         }
         throw error;
       });
@@ -72,7 +73,7 @@
       });
     } catch (error) {
       if (error instanceof TypeError) {
-        throw new Error(`Cannot reach backend server at ${API_BASE_URL}. Please ensure the Express server is running.`);
+        throw new Error(`Cannot reach backend server at ${API_BASE_URL || window.location.origin}. Please ensure the Express server is running.`);
       }
       throw error;
     }
